@@ -1,0 +1,19 @@
+name: doc_numbers
+description: Generate sequential invoice, receipt and order numbers with date templates, calendar resets, previews and pluggable atomic counters in pure Dart.
+version: 0.1.0
+repository: https://github.com/amrNaser99/doc_numbers
+issue_tracker: https://github.com/amrNaser99/doc_numbers/issues
+topics:
+  - invoice
+  - numbering
+  - sequence
+  - pos
+  - receipts
+
+environment:
+  sdk: ^3.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  sqlite3: ^3.0.0
+  test: ^1.26.0
