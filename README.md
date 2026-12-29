@@ -8,7 +8,7 @@ Generate numbers like **INV-CAI-2026-000042** in Dart and Flutter. Give each
 branch its own counter, restart at calendar boundaries and preview the next
 number while a customer edits an order. No runtime dependencies.
 
-[Quick start](#quick-start) · [Patterns](#patterns) · [SQLite](#sqlite) · [API reference](https://pub.dev/documentation/doc_numbers/latest/doc_numbers/) · [Report an issue](https://github.com/amrNaser99/doc_numbers/issues)
+[Quick start](#quick-start) · [Patterns](#patterns) · [SQLite](#sqlite) · [Generator source](https://github.com/amrNaser99/doc_numbers/blob/main/lib/src/doc_numbers_base.dart) · [Report an issue](https://github.com/amrNaser99/doc_numbers/issues)
 
 ## Quick start
 
@@ -45,7 +45,7 @@ that need to survive a restart, see [SQLite](#sqlite).
 
 [![Preview and reserve a Cairo invoice, increment the counter and start a new year](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/invoice.gif)](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/invoice.mp4)
 
-[Invoice walkthrough · MP4 · 20 seconds](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/invoice.mp4) · [Dart example](https://github.com/amrNaser99/doc_numbers/blob/main/example/doc_numbers_example.dart)
+[Download invoice walkthrough · MP4 · 20 seconds](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/invoice.mp4) · [Dart example](https://github.com/amrNaser99/doc_numbers/blob/main/example/doc_numbers_example.dart)
 
 ## Patterns
 
@@ -126,7 +126,7 @@ file and issues the next number. With a fresh database in 2026, you get
 
 [![Two Dart processes opening the same SQLite file issue consecutive invoice numbers](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/sqlite.gif)](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/sqlite.mp4)
 
-[SQLite walkthrough · MP4 · 16 seconds](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/sqlite.mp4) · [Concurrency test](https://github.com/amrNaser99/doc_numbers/blob/main/test/sqlite_test.dart)
+[Download SQLite walkthrough · MP4 · 16 seconds](https://raw.githubusercontent.com/amrNaser99/doc_numbers/main/assets/sqlite.mp4) · [Concurrency test](https://github.com/amrNaser99/doc_numbers/blob/main/test/sqlite_test.dart)
 
 ### Connect another database
 
